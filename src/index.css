@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Gold rule utility */
+.gold-rule {
+  width: 60px;
+  height: 2px;
+  background-color: #C5A028;
+  margin-top: 12px;
+}
+
+/* Input focus style */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #C5A028 !important;
+  box-shadow: 0 0 0 3px rgba(197, 160, 40, 0.12);
+}
+
+/* Text selection */
+::selection {
+  background-color: #C5A028;
+  color: #06101F;
+}
